@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#DC2626"/>
+  <!-- Cargo Box -->
+  <rect x="8" y="18" width="29" height="22" rx="3" fill="#FFFFFF"/>
+  <!-- Red Stripe on Cargo -->
+  <rect x="8" y="29" width="29" height="4" fill="#0B1F3A"/>
+  <!-- Truck Cab -->
+  <path d="M37 23H47.5C49.2 23 50.7 23.9 51.5 25.4L55.2 32.1C55.7 33 56 34 56 35V40H37V23Z" fill="#FFFFFF"/>
+  <!-- Cab Windshield -->
+  <path d="M40 26H47.2C48.1 26 48.9 26.5 49.4 27.3L52 32H40V26Z" fill="#0B1F3A"/>
+  <!-- Chassis -->
+  <rect x="7" y="40" width="50" height="3.5" rx="1.5" fill="#0B1F3A"/>
+  <!-- Front Wheel -->
+  <circle cx="46" cy="45" r="5.5" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="2.2"/>
+  <circle cx="46" cy="45" r="1.8" fill="#FFFFFF"/>
+  <!-- Rear Wheel -->
+  <circle cx="19" cy="45" r="5.5" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="2.2"/>
+  <circle cx="19" cy="45" r="1.8" fill="#FFFFFF"/>
+  <!-- Headlight -->
+  <rect x="53.5" y="34.5" width="2.5" height="3" rx="1" fill="#DC2626"/>
+</svg>
